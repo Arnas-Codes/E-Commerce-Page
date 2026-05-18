@@ -1,6 +1,6 @@
 import React, { useState } from "react";
-import Nav from "./Nav.jsx";
-import Body from "./Body.jsx";
+import Nav from "./Components/Nav.jsx";
+import Body from "./Components/Body.jsx";
 
 const App = () => {
   const [count, setCount] = useState(0);

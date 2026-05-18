@@ -1,11 +1,11 @@
 import React from "react";
-import menu from "./assets/icon-menu.svg";
-import logo from "./assets/logo.svg";
-import cart from "./assets/icon-cart.svg";
-import avatar from "./assets/image-avatar.png";
-import product1 from "./assets/image-product-1.jpg";
-import iconClose from "./assets/icon-close.svg";
-import iconDelete from "./assets/icon-delete.svg";
+import menu from "../assets/icon-menu.svg";
+import logo from "../assets/logo.svg";
+import cart from "../assets/icon-cart.svg";
+import avatar from "../assets/image-avatar.png";
+import product1 from "../assets/image-product-1.jpg";
+import iconClose from "../assets/icon-close.svg";
+import iconDelete from "../assets/icon-delete.svg";
 
 const Nav = ({ cartItem, cost, setCartItem }) => {
   const [isCartOpen, setIsCartOpen] = React.useState(false);

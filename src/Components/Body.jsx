@@ -1,21 +1,21 @@
 import React from "react";
-import product1 from "./assets/image-product-1.jpg";
-import product2 from "./assets/image-product-2.jpg";
-import product3 from "./assets/image-product-3.jpg";
-import product4 from "./assets/image-product-4.jpg";
+import product1 from "../assets/image-product-1.jpg";
+import product2 from "../assets/image-product-2.jpg";
+import product3 from "../assets/image-product-3.jpg";
+import product4 from "../assets/image-product-4.jpg";
 
-import product1T from "./assets/image-product-1-thumbnail.jpg";
-import product2T from "./assets/image-product-2-thumbnail.jpg";
-import product3T from "./assets/image-product-3-thumbnail.jpg";
-import product4T from "./assets/image-product-4-thumbnail.jpg";
+import product1T from "../assets/image-product-1-thumbnail.jpg";
+import product2T from "../assets/image-product-2-thumbnail.jpg";
+import product3T from "../assets/image-product-3-thumbnail.jpg";
+import product4T from "../assets/image-product-4-thumbnail.jpg";
 
-import iconCart from "./assets/icon-cart.svg";
-import iconMinus from "./assets/icon-minus.svg";
-import iconPlus from "./assets/icon-plus.svg";
+import iconCart from "../assets/icon-cart.svg";
+import iconMinus from "../assets/icon-minus.svg";
+import iconPlus from "../assets/icon-plus.svg";
 
-import nextBtn from "./assets/icon-next.svg";
-import previousBtn from "./assets/icon-previous.svg";
-import closeBtn from "./assets/icon-close.svg";
+import nextBtn from "../assets/icon-next.svg";
+import previousBtn from "../assets/icon-previous.svg";
+import closeBtn from "../assets/icon-close.svg";
 
 const Body = ({ count, setCount, setCart }) => {
   const [activeImage, setActiveImage] = React.useState(0);
